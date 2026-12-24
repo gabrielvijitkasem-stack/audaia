@@ -1,0 +1,588 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audaïa</title>
+  <meta name="description" content="L’architecte de vos données et de votre IA">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='121 192 160 160'%3E%3Cpath d='M138.3 305.5L192.5 236.5Q201.5 226 210.5 236.5L264.7 305.5' fill='none' stroke='%23000' stroke-width='19' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Masque la page le temps que GSAP prépare les tracés ; se lève tout seul si le script ne répond pas. -->
+  <script>document.documentElement.classList.add('is-loading');setTimeout(function(){document.documentElement.classList.remove('is-loading')},3500)</script>
+</head>
+<body>
+  <main>
+    <section class="page" id="p1" data-page="1">
+      <div class="screen"><div class="stage">
+        <svg class="art" viewBox="0 0 1920 1080" aria-hidden="true" focusable="false">
+          <path class="main" d="M0 880H792C837.5 880 842 841 842 805C842 771.6 845.3 734.1 871.1 709.7C875.7 705.4 884.4 699.1 890.2 696.7C890.7 696.5 895.4 694.9 895.7 694.8C901.7 691.3 905 684.4 905 672A46 46 0 1 1 927 672C927 684.4 932.5 690.9 938 696C972.4 729.4 983.7 770 1040 770H1110C1126.3 770 1145.4 764.2 1159.4 755.9C1163.1 753.6 1169.8 748.7 1173.3 745.9C1177.6 742.5 1184.5 736.8 1188.4 732.9C1197.4 723.9 1208.4 709.5 1215.6 698.8C1216.8 696.9 1217.8 696 1219.2 693.9C1219.7 693.1 1220.8 690.8 1221.4 689.8C1224.8 683.7 1228.4 678 1231.8 671.8C1236.8 662.4 1240.7 653.1 1245.4 643.8C1246.3 641.9 1247.9 639.6 1248.6 638C1249.1 636.6 1249.5 634.4 1250 632.7C1251.2 629.2 1253 625.3 1254.3 621.8C1261 604.2 1266.7 586 1271.5 567.8C1274.8 555 1277 543.4 1280 530C1287.3 570.9 1294.5 609.6 1305.5 649.7C1307 655.2 1309 661.3 1310.3 666.7C1310.7 668.6 1310.9 671.2 1311.4 672.9C1312.1 675.2 1313.2 676.6 1314 678.7C1316.6 685.7 1318.9 693.6 1321.5 700.7C1326.3 714.1 1331.5 725.8 1337.3 738.7C1338.3 741 1340.4 746.3 1341.3 748C1342.2 749.5 1343.1 750.3 1344 751.7C1345.9 754.6 1347.5 757.8 1349.4 760.7C1354.8 769.2 1363.5 781.3 1371 787.8C1378.4 794.2 1390 800 1400 800C1409.8 800 1421.2 794.5 1428.5 788.2C1436 781.8 1444.9 769.8 1450.3 761.3C1452.1 758.4 1453.8 755.1 1455.6 752.3C1456.4 751.1 1457.8 749.5 1458.4 748.5C1459.4 746.5 1461.3 741.7 1462.4 739.3C1468.2 726.4 1473.4 714.6 1478.3 701.3C1480.9 694.1 1483.2 686.2 1485.8 679.3C1486.6 677.3 1487.9 675.2 1488.5 673.4C1489.1 671.3 1489.3 668.6 1489.8 666.2C1491.1 661.1 1493 655.5 1494.4 650.3C1505.4 609.9 1512.6 571.1 1520 530C1527.4 574.4 1534.9 617 1545.6 660.7C1547.1 666.9 1549.1 673.6 1550.3 679.7C1550.8 682 1550.9 684.9 1551.4 686.9C1552.1 689.1 1553.1 690.6 1553.8 692.8C1554.7 695.3 1555.3 698.1 1556.1 700.7C1562.1 720.5 1567.8 739.3 1575 758.7C1576.5 762.9 1578.6 767.6 1580 771.7C1580.5 773.2 1580.9 775.8 1581.4 776.9C1582.2 778.9 1583.5 780.6 1584.5 782.7C1588.7 791.3 1592.2 800 1596.7 808.7C1600.5 816.1 1604.5 822.6 1608.5 829.7C1609.3 831.1 1610.6 834 1611.3 835C1612.3 836.4 1614 838.2 1615.2 839.7C1620.8 847 1625.2 853.2 1631.7 859.8C1644.1 872.2 1642.4 867.1 1660 880"/>
+          <path class="deck" d="M1020 880H1660"/>
+          <path class="leg" d="M1070 770V880"/>
+          <path class="pencil paper" d="M1078 768L1075.5 751L1035 691L1024 698L1064 758Z"/>
+          <path class="hanger thin" d="M1160 754.9V880"/>
+          <path class="hanger thin" d="M1190 730.3V880"/>
+          <path class="hanger thin" d="M1220 690.5V880"/>
+          <path class="hanger thin" d="M1250 630.1V880"/>
+          <path class="hanger thin" d="M1310 661.8V880"/>
+          <path class="hanger thin" d="M1340 742.8V880"/>
+          <path class="hanger thin" d="M1370 786V880"/>
+          <path class="hanger thin" d="M1400 800V880"/>
+          <path class="hanger thin" d="M1430 786V880"/>
+          <path class="hanger thin" d="M1460 742.5V880"/>
+          <path class="hanger thin" d="M1490 661.9V880"/>
+          <path class="hanger thin" d="M1550 674V880"/>
+          <path class="hanger thin" d="M1580 769V880"/>
+          <path class="hanger thin" d="M1610 830.6V880"/>
+          <path class="tower" d="M1280 926V530"/>
+          <circle class="ring paper" cx="1280" cy="530" r="12"/>
+          <path class="tower" d="M1520 926V530"/>
+          <circle class="ring paper" cx="1520" cy="530" r="12"/>
+          <path class="wave" d="M1310 912C1314.1 909.6 1314.8 908.3 1319.7 906.9C1335.3 902.3 1340.8 917.7 1354.7 917.9C1369 918.1 1375.1 901.8 1390.8 907C1395.7 908.6 1395.9 909.7 1400 912"/>
+          <path class="wave" d="M1410 912C1414.1 909.6 1414.8 908.3 1419.7 906.9C1435.3 902.3 1440.8 917.7 1454.7 917.9C1469 918.1 1475.1 901.8 1490.8 907C1495.7 908.6 1495.9 909.7 1500 912"/>
+          <path class="sky" d="M1660 880V770H1702"/>
+          <path class="sky" d="M1702 880V690H1746V880"/>
+          <path class="sky" d="M1746 734H1776"/>
+          <path class="sky" d="M1776 880V610L1801 580L1826 610V880"/>
+          <path class="sky" d="M1826 700H1868V880H1920"/>
+          <path class="chart" d="M1681 820L1724 746L1761 790L1801 660"/>
+          <circle class="node paper" cx="1681" cy="820" r="8"/>
+          <circle class="node paper" cx="1724" cy="746" r="8"/>
+          <circle class="node paper" cx="1761" cy="790" r="8"/>
+          <circle class="goal ink" cx="1801" cy="660" r="11.5"/>
+        </svg>
+        <h1 class="hero">
+          <svg class="logo logo--hero" viewBox="128.5 188 871 127.2" role="img" aria-label="Audaïa" style="--x:128.5;--y:188;--w:871"><path d="M138.3 305.5L192.5 236.5Q201.5 226 210.5 236.5L264.7 305.5"/><path d="M296 230.3V268Q296 305.5 333.5 305.5H405.5Q443 305.5 443 268V230.3"/><path d="M482.3 230.3H592Q627 230.3 627 268Q627 305.5 592 305.5H482.3V264.5"/><path d="M661.7 305.5L715.9 236.5Q724.9 226 733.9 236.5L788.1 305.5"/><path d="M824.3 230.3V305.5"/><path d="M863.3 305.5L917.5 236.5Q926.5 226 935.5 236.5L989.7 305.5"/><circle cx="808" cy="198.4" r="10.3"/><circle cx="841" cy="198.4" r="10.3"/></svg>
+          <span class="t t68" style="--x:128;--y:377.85">L’architecte de vos données <br>et de votre IA</span>
+        </h1>
+        <div class="slot" data-crop="770 500 1150 435"></div>
+        <p class="t b30" style="--x:128;--y:941.05">Kris Vijitkasem</p>
+      </div></div>
+    </section>
+    <section class="page" id="p2" data-page="2">
+      <div class="screen"><div class="stage">
+        <svg class="art" viewBox="0 0 1920 1080" aria-hidden="true" focusable="false">
+          <path class="main" d="M0 926H1382C1420.9 926 1428.8 903.4 1431.8 870.3C1437.5 808.4 1472.3 789.3 1527 772C1536.2 769 1544 761.8 1544 748A46 46 0 1 1 1576 748C1576 761.8 1583.8 769 1593 772C1647.4 789.2 1682.8 808.6 1688.2 870.2C1690.4 895.8 1692.2 926 1726 926C1849.7 926 1800.3 636 1920 636"/>
+          <path class="question" d="M1436 360A124 124 0 1 1 1624 466C1585 489.3 1560 511.8 1560 560V614"/>
+        </svg>
+        <h2 class="t title" style="--x:128;--y:128.1">Tout est parti d’un constat.</h2>
+        <p class="t t56" style="--x:128;--y:263.95">On l’entend partout&nbsp;: <br>«&nbsp;l’IA est simple, performante et facile à adopter&nbsp;».</p>
+        <p class="t t84" style="--x:128;--y:439.6">Alors, pourquoi la valeur <br>reste-t-elle floue quand les risques <br>et les coûts, eux, sont bien réels&nbsp;?</p>
+        <p class="t t56" style="--x:128;--y:764.8">Et si ce qui manquait n’était pas la technologie&nbsp;?</p>
+        <div class="slot" data-crop="1230 215 690 735"></div>
+        <footer class="foot"><svg class="logo logo--foot" viewBox="128.5 188 871 127.2" role="img" aria-label="Audaïa" style="--x:128.7;--y:1015.2;--w:148.6"><path d="M138.3 305.5L192.5 236.5Q201.5 226 210.5 236.5L264.7 305.5"/><path d="M296 230.3V268Q296 305.5 333.5 305.5H405.5Q443 305.5 443 268V230.3"/><path d="M482.3 230.3H592Q627 230.3 627 268Q627 305.5 592 305.5H482.3V264.5"/><path d="M661.7 305.5L715.9 236.5Q724.9 226 733.9 236.5L788.1 305.5"/><path d="M824.3 230.3V305.5"/><path d="M863.3 305.5L917.5 236.5Q926.5 226 935.5 236.5L989.7 305.5"/><circle cx="808" cy="198.4" r="10.3"/><circle cx="841" cy="198.4" r="10.3"/></svg><span class="t folio" style="--x:1792;--y:1009.77">2</span></footer>
+      </div></div>
+    </section>
+    <section class="page" id="p3" data-page="3">
+      <div class="screen"><div class="stage">
+        <svg class="art" viewBox="0 0 1920 1080" aria-hidden="true" focusable="false">
+          <path class="main" d="M0 636H560C688.8 636 701.3 802 860 802C995.4 802 1036.8 640.8 1144.7 590.3C1163.7 581.4 1187 576 1208 576H1920"/>
+          <circle class="ball" cx="860" cy="718" r="82"/>
+          <path class="pole" d="M1560 576V490"/>
+          <path class="flag" d="M1560 490L1624 512L1560 534"/>
+        </svg>
+        <h2 class="t title" style="--x:128;--y:128.1">Rendre la valeur concrète.</h2>
+        <p class="t t88" style="--x:128;--y:248.75">Tant que la valeur reste abstraite, personne n’a <br>de bonne raison de changer.</p>
+        <div class="slot" data-crop="540 465 1130 355"></div>
+        <p class="t b36" style="--x:128;--y:851.65">Audaïa rend visible la valeur de l’IA sur un cas réel de votre entreprise. Dirigeants et managers <br>voient ce qu’ils y gagnent, et l’envie de changer suit.</p>
+        <footer class="foot"><svg class="logo logo--foot" viewBox="128.5 188 871 127.2" role="img" aria-label="Audaïa" style="--x:128.7;--y:1015.2;--w:148.6"><path d="M138.3 305.5L192.5 236.5Q201.5 226 210.5 236.5L264.7 305.5"/><path d="M296 230.3V268Q296 305.5 333.5 305.5H405.5Q443 305.5 443 268V230.3"/><path d="M482.3 230.3H592Q627 230.3 627 268Q627 305.5 592 305.5H482.3V264.5"/><path d="M661.7 305.5L715.9 236.5Q724.9 226 733.9 236.5L788.1 305.5"/><path d="M824.3 230.3V305.5"/><path d="M863.3 305.5L917.5 236.5Q926.5 226 935.5 236.5L989.7 305.5"/><circle cx="808" cy="198.4" r="10.3"/><circle cx="841" cy="198.4" r="10.3"/></svg><span class="t folio" style="--x:1792;--y:1009.77">3</span></footer>
+      </div></div>
+    </section>
+    <section class="page" id="p4" data-page="4">
+      <div class="screen"><div class="stage">
+        <svg class="art" viewBox="0 0 1920 1080" aria-hidden="true" focusable="false">
+          <path class="main" d="M0 468H113C135.8 468 136.6 444.1 137 427.3C137.5 404.3 137.4 387 159.4 374.4C162.5 372.6 164.3 370 164.3 363.7A23.6 23.6 0 1 1 175.1 363.7C175.1 370 178.2 374 181 376.6C199.1 394.2 197.8 408.5 228 408.5H298V468H320C336.3 468 334.5 433.5 334.8 422.8C335.2 406.2 336.5 384.3 352.3 375.2C355.4 373.4 357.4 369.9 357.4 363.6A23.6 23.6 0 1 1 368.2 363.6C368.2 369.9 370.2 373.4 373.3 375.2C388.9 384.2 390.4 406.4 390.8 422.7C391.1 434.2 389 468 406.1 468H429.4C445.6 468 443.8 433.5 444.1 422.8C444.5 406.2 445.8 384.3 461.6 375.2C464.7 373.4 466.7 369.9 466.7 363.6A23.6 23.6 0 1 1 477.5 363.6C477.5 369.9 479.5 373.4 482.6 375.2C498.2 384.2 499.7 406.4 500.1 422.7C500.4 434.2 498.3 468 515.4 468H590C608.5 468 626.3 463.9 630.4 443.3C631.6 437.2 630.9 423 631 416C630.8 415.9 626.9 415.4 626.2 415.3C621.9 414.5 616.2 412.5 612.3 410.5C588 398.1 575.2 371.2 582 344.7C586.2 328.3 596.7 315.3 611.7 307.4C629.8 298 652.9 299.3 669.8 310.8C673.4 313.3 681 319.4 683.2 323.1C689.6 334.2 691.7 340.2 695.1 351.7C695.6 353.3 695.6 358.9 695.6 360.7C695.1 375.4 688.8 389.6 678.4 399.9C671.5 406.7 661.7 412.4 652.3 414.7C650.1 415.2 646.7 415.5 645 416C644.9 422.9 644.2 438.2 645.6 444.3C650.1 464.2 668 468 686 468H1001.5C1024 468 1024.6 443.1 1025 426.8C1025.5 403.8 1025.6 387 1047.5 374.4C1050.6 372.6 1052.4 370 1052.4 363.7A23.6 23.6 0 1 1 1063.2 363.7C1063.2 370 1066.3 374 1069.1 376.6C1087.2 394.2 1085.6 408.5 1116 408.5H1299.5V372.5H1335.5V361.8H1314.5Q1305.8 361.8 1305.8 353V325.5Q1305.8 316.7 1314.5 316.7H1368.8Q1377.5 316.7 1377.5 325.5V353Q1377.5 361.8 1368.8 361.8H1348V372.5H1384V468H1424V428H1437C1453.2 428 1451.4 393.5 1451.7 382.8C1452.1 366.2 1453.4 344.3 1469.2 335.2C1472.3 333.4 1474.3 329.9 1474.3 323.6A23.6 23.6 0 1 1 1485.1 323.6C1485.1 329.9 1487.1 333.4 1490.2 335.2C1505.8 344.2 1507.3 366.4 1507.7 382.7C1508 394.2 1505.9 428 1523 428H1546V388H1614V348H1682V308H1792V468H1920"/>
+          <path class="desk" d="M240 408.5V468H298"/>
+          <g class="g-bag1"><path class="bag1 paper" d="M254 374L282 374L285 408.5L251 408.5Z"/><path class="bag1-h" d="M261 382.5L261 369C261 365.2 264.5 362.7 268 362.7C271.6 362.7 275 365.2 275 369L275 382.5"/></g>
+          <g class="g-bag2"><path class="bag2 paper" d="M388.1 427.9L416.1 427.9L419.1 462.4L385.1 462.4Z"/><path class="bag2-h" d="M395.1 436.4L395.1 422.9C395.1 419.1 398.6 416.6 402.1 416.6C405.7 416.6 409.1 419.1 409.1 422.9L409.1 436.4"/></g>
+          <g class="g-bag3"><path class="bag3 paper" d="M497.4 427.9L525.4 427.9L528.4 462.4L494.4 462.4Z"/><path class="bag3-h" d="M504.4 436.4L504.4 422.9C504.4 419.1 507.9 416.6 511.4 416.6C515 416.6 518.4 419.1 518.4 422.9L518.4 436.4"/></g>
+          <path class="arm2" d="M375.5 393C378 406 383.5 417.8 393.5 417.8C396.5 417.8 398.5 417.2 400.5 416.4"/>
+          <path class="arm3" d="M484.8 393C487.3 406 492.8 417.8 502.8 417.8C505.8 417.8 507.8 417.2 509.8 416.4"/>
+          <circle class="tring" cx="638" cy="358.7" r="37.5"/>
+          <circle class="tring" cx="638" cy="358.7" r="17.2"/>
+          <g class="g-arrow"><path class="arrow" d="M638 358.7L763 308"/><path class="fletch" d="M738.5 302.5L728.5 322L749.5 329"/><path class="fletch" d="M756 295.5L746 315L767 322"/><path class="fletch" d="M773 288.5L763 308L784 315"/></g>
+          <path class="screen" d="M1164 408.5V351Q1164 343 1172 343H1246Q1254 343 1254 351V408.5"/>
+          <path class="plot" d="M1181 391.5L1198 372.5L1213.5 382.5L1237.3 357"/>
+          <path class="stand" d="M1209 408.5V468"/>
+          <path class="standfoot" d="M1187 468H1231"/>
+          <path class="antenna" d="M1341.5 316.7V300"/>
+          <circle class="bulbdot ink" cx="1341.5" cy="296.3" r="7"/>
+          <circle class="eye ink" cx="1329" cy="338.4" r="5.5"/>
+          <circle class="eye ink" cx="1354" cy="338.4" r="5.5"/>
+          <path class="pole" d="M1737 308V240"/>
+          <path class="flag" d="M1737 240L1785 257L1737 274"/>
+        </svg>
+        <h2 class="t title" style="--x:128;--y:128.1">Pour qui travaille Audaïa&nbsp;?</h2>
+        <div class="cols">
+          <div class="col" data-crop="50 240 500 235">
+            <h3 class="t t37" style="--x:128;--y:524">Pour les entreprises qui <br>ont mieux à faire que de <br>l’informatique.</h3>
+            <p class="t b28 mute" style="--x:128;--y:722.95">Nous cadrons le projet et <br>dirigeons les travaux.</p>
+          </div>
+          <div class="col" data-crop="545 284 400 188">
+            <h3 class="t t37" style="--x:556;--y:524">Pour les entreprises qui <br>veulent consacrer toute <br>leur énergie à leur métier.</h3>
+            <p class="t b28 mute" style="--x:556;--y:722.95">Vos outils ne changent pas, <br>nous travaillons en parallèle.</p>
+          </div>
+          <div class="col" data-crop="994 277 420 197.4">
+            <h3 class="t t37" style="--x:984;--y:524.5">Vous croyez à l’IA. <br>Mettons-la au travail.</h3>
+            <p class="t b28 mute" style="--x:984;--y:722.7">Nous commençons par <br>un cas concret, choisi <br>avec vous.</p>
+          </div>
+          <div class="col" data-crop="1412 238 500 235">
+            <h3 class="t t37" style="--x:1412;--y:524">Vous avez déjà essayé <br>l’IA. Allons cette fois <br>jusqu’au bout.</h3>
+            <p class="t b28 mute" style="--x:1412;--y:722.7">Nous repartons de vos <br>essais pour en faire un outil <br>utile chaque jour.</p>
+          </div>
+        </div>
+        <p class="t b36" style="--x:128;--y:902.95">Un même point de départ&nbsp;: votre métier et vos données.</p>
+        <footer class="foot"><svg class="logo logo--foot" viewBox="128.5 188 871 127.2" role="img" aria-label="Audaïa" style="--x:128.7;--y:1015.2;--w:148.6"><path d="M138.3 305.5L192.5 236.5Q201.5 226 210.5 236.5L264.7 305.5"/><path d="M296 230.3V268Q296 305.5 333.5 305.5H405.5Q443 305.5 443 268V230.3"/><path d="M482.3 230.3H592Q627 230.3 627 268Q627 305.5 592 305.5H482.3V264.5"/><path d="M661.7 305.5L715.9 236.5Q724.9 226 733.9 236.5L788.1 305.5"/><path d="M824.3 230.3V305.5"/><path d="M863.3 305.5L917.5 236.5Q926.5 226 935.5 236.5L989.7 305.5"/><circle cx="808" cy="198.4" r="10.3"/><circle cx="841" cy="198.4" r="10.3"/></svg><span class="t folio" style="--x:1792;--y:1009.77">4</span></footer>
+      </div></div>
+    </section>
+    <section class="page" id="p5" data-page="5">
+      <div class="screen"><div class="stage">
+        <svg class="art" viewBox="0 0 1920 1080" aria-hidden="true" focusable="false">
+          <path class="main" d="M0 380H230C263.6 380 295.8 363 320.3 341.1C324.7 337.1 334.3 328.2 337.8 323.7C339.1 322.1 339.1 320.8 340.2 319.5C342.4 316.7 344.3 314.9 346.6 311.8C353.6 302.5 361.4 288 364.5 276.8C366 271.1 365.8 270.2 366.3 264.7C366.4 262.7 367.2 262.9 367.2 259.8C367.4 252.6 363.5 243.7 358.4 238.8C350.4 231.1 336.8 229.6 326.2 230.2C266.3 233.2 259.2 301.9 295.7 338.3C306.3 348.9 320.1 356 334.7 359.1C374.4 367.6 442 348 450.5 302.3C453.6 285.8 447.5 271 433.8 261.5C426.7 256.5 419.9 255.3 411.7 254C411.1 253.8 407 253.1 406.8 253C405.1 253 403.2 253.9 400.8 254.1C390.8 255.2 384.6 255.2 374.7 259.2C369.3 261.4 369.6 261.5 364.9 264.2C361.5 266.1 360.2 266.4 356.7 269C345.7 277.3 338.6 289.4 337.3 303.2C336.9 306.9 336.9 312.8 337.9 316.2C338.2 317.2 338.9 318.3 339.1 319.1C339.6 321.2 338.8 321.4 339.6 324.4C341.2 329.9 348.8 341 352.8 345.3C361.9 355.1 364.2 355.5 374.9 360.8C398.3 372.4 416.2 373.2 441.6 369C449 367.8 449.2 368.9 457.8 365.7C482.7 356.4 500.6 340.1 506.2 313.3C511.2 289.1 503.6 262.7 484.3 246.8C470.3 235.2 451.7 232.3 434.3 236.1C421.8 238.9 413.3 243.4 404.8 253.1C374.1 288.4 407.5 347.4 442 368C442.4 368.3 451.7 372.4 452.2 372.7C469.8 379.9 476.6 380 495 380H1000V330H1080V380H1160V295H1240V380H1320V260H1400V380H1480V222H1560V380H1920"/>
+        </svg>
+        <h2 class="t title" style="--x:128;--y:128.1">Vos données peuvent faire bien plus&nbsp;!</h2>
+        <div class="cols cols--two">
+          <div class="col" data-crop="150 225 460 161">
+            <h3 class="t h32" style="--x:128;--y:420.5">Aujourd’hui</h3>
+            <i class="rule" style="--x:128;--y:481;--w:603"></i>
+            <h4 class="t t42" style="--x:128;--y:499.9">Vos outils</h4>
+            <p class="t b30 mute" style="--x:128;--y:552.7">Ils font tourner le quotidien.</p>
+            <i class="rule" style="--x:128;--y:659;--w:603"></i>
+            <h4 class="t t42" style="--x:128;--y:677.9">Vos données</h4>
+            <p class="t b30 mute" style="--x:128;--y:730.7">Elles restent dans chaque outil.</p>
+            <i class="rule" style="--x:128;--y:837;--w:603"></i>
+            <h4 class="t t42" style="--x:128;--y:855.9">Vos équipes</h4>
+            <p class="t b30 mute" style="--x:128;--y:908.7">Elles cherchent l’information.</p>
+          </div>
+          <div class="col" data-crop="950 155 660 231">
+            <h3 class="t h32" style="--x:827.1;--y:420.5">Demain</h3>
+            <i class="rule rule--dark" style="--x:827.1;--y:481;--w:964.9"></i>
+            <h4 class="t t42" style="--x:827.1;--y:499.9">Vos outils</h4>
+            <p class="t b30 mute" style="--x:827.1;--y:552.7">Ils ne changent pas. En parallèle, l’analyse menée avec vous aide à <br>décider et à agir.</p>
+            <i class="rule rule--dark" style="--x:827.1;--y:659;--w:964.9"></i>
+            <h4 class="t t42" style="--x:827.1;--y:677.9">Vos données</h4>
+            <p class="t b30 mute" style="--x:827.1;--y:730.7">Un nouveau prisme de lecture et plus de dimensions d’analyse&nbsp;: elles <br>vous apportent plus de valeur.</p>
+            <i class="rule rule--dark" style="--x:827.1;--y:837;--w:964.9"></i>
+            <h4 class="t t42" style="--x:827.1;--y:855.9">Vos équipes</h4>
+            <p class="t b30 mute" style="--x:827.1;--y:908.7">Elles se consacrent à vos clients.</p>
+          </div>
+        </div>
+        <footer class="foot"><svg class="logo logo--foot" viewBox="128.5 188 871 127.2" role="img" aria-label="Audaïa" style="--x:128.7;--y:1015.2;--w:148.6"><path d="M138.3 305.5L192.5 236.5Q201.5 226 210.5 236.5L264.7 305.5"/><path d="M296 230.3V268Q296 305.5 333.5 305.5H405.5Q443 305.5 443 268V230.3"/><path d="M482.3 230.3H592Q627 230.3 627 268Q627 305.5 592 305.5H482.3V264.5"/><path d="M661.7 305.5L715.9 236.5Q724.9 226 733.9 236.5L788.1 305.5"/><path d="M824.3 230.3V305.5"/><path d="M863.3 305.5L917.5 236.5Q926.5 226 935.5 236.5L989.7 305.5"/><circle cx="808" cy="198.4" r="10.3"/><circle cx="841" cy="198.4" r="10.3"/></svg><span class="t folio" style="--x:1792;--y:1009.77">5</span></footer>
+      </div></div>
+    </section>
+    <section class="page" id="p6" data-page="6">
+      <div class="screen"><div class="stage">
+        <svg class="art" viewBox="0 0 1920 1080" aria-hidden="true" focusable="false">
+          <path class="main" d="M1360 310H1920"/>
+          <path class="cable" d="M1400 310C1404.2 308.4 1414.1 305.8 1420.7 303.3C1426 301.3 1439.5 291.8 1443.8 288C1445.2 286.7 1447.7 283.8 1449.2 282.3C1455.5 276 1459.7 270.1 1465.1 263.3C1466 262.2 1467.7 260.4 1468.4 259.5C1469.5 257.9 1470.7 255.2 1471.8 253.3C1477.2 244.1 1482 235.9 1486.7 226.3C1488.1 223.4 1489.3 220.1 1490.7 217.3C1491.6 215.6 1492.9 214.1 1493.5 212.5C1494.1 211.1 1494.4 208.9 1494.9 207.2C1495.9 204.4 1497.3 201.2 1498.4 198.3C1504.2 182.5 1508.9 166.6 1513 150.3C1515.7 139.4 1517.6 129.2 1520 118C1526.6 145.3 1532.3 169.3 1541.7 195.8C1542.8 199 1544.4 202.6 1545.3 205.7C1545.7 206.9 1545.9 208.9 1546.4 209.9C1547.2 211.9 1548.1 212.9 1549 214.8C1551.3 219.2 1553.2 224.1 1555.4 228.7C1559.6 237.4 1563.8 244.5 1568.7 252.7C1569.7 254.3 1570.6 256.6 1571.6 258C1573.2 260.1 1577.9 265.7 1579.8 267.7C1590.5 279.6 1602.9 290.5 1620 290.5C1637.2 290.5 1649.8 279.4 1660.6 267.3C1662.6 265.1 1667.1 259.8 1668.7 257.5C1669.4 256.4 1670.8 253.7 1671.6 252.3C1676.2 244.4 1680.3 237.6 1684.3 229.2C1686.6 224.7 1688.5 219.7 1690.7 215.3C1691.5 213.6 1692.8 211.9 1693.4 210.4C1694.1 208.9 1694.3 206.9 1694.8 205.2C1695.7 202.3 1697.1 199.2 1698.1 196.3C1707.6 169.5 1713.3 145.7 1720 118C1722.5 129.3 1724.3 139.7 1727.1 150.7C1731.2 167.1 1736 182.9 1741.8 198.8C1742.9 201.7 1744.3 204.8 1745.2 207.7C1745.8 209.5 1745.9 211.2 1746.7 213C1747.1 214.1 1748.3 215.5 1749 216.7C1750.6 219.7 1752 223.5 1753.5 226.7C1758 236 1762.6 243.9 1767.8 252.7C1768.8 254.4 1770.4 257.7 1771.3 259C1772.2 260.4 1774 262.2 1775.2 263.7C1780.6 270.5 1785 276.5 1791.2 282.8C1792.9 284.4 1795.1 287 1796.7 288.4C1800.6 291.9 1813.9 301.2 1818.7 303C1825.6 305.6 1835.4 308.2 1840 310"/>
+          <path class="hanger thin" d="M1445 285.8V310"/>
+          <path class="hanger thin" d="M1470 254.8V310"/>
+          <path class="hanger thin" d="M1495 204.4V310"/>
+          <path class="hanger thin" d="M1545 201.9V310"/>
+          <path class="hanger thin" d="M1570 253.2V310"/>
+          <path class="hanger thin" d="M1595 281.2V310"/>
+          <path class="hanger thin" d="M1620 290.5V310"/>
+          <path class="hanger thin" d="M1645 281.2V310"/>
+          <path class="hanger thin" d="M1670 253.4V310"/>
+          <path class="hanger thin" d="M1695 201.8V310"/>
+          <path class="hanger thin" d="M1745 204.4V310"/>
+          <path class="hanger thin" d="M1770 254.9V310"/>
+          <path class="hanger thin" d="M1795 285.7V310"/>
+          <path class="tower" d="M1520 346L1520 118"/>
+          <path class="tower" d="M1720 346L1720 118"/>
+          <circle class="ring paper" cx="1520" cy="118" r="10"/>
+          <circle class="ring paper" cx="1720" cy="118" r="10"/>
+          <path class="wave" d="M1550 334C1553.7 331.5 1555.3 330.2 1559.7 328.9C1576.3 324 1581.5 341.9 1597.8 339.7C1603.1 339 1605.7 336.8 1610 334"/>
+          <path class="wave" d="M1630 334C1633.7 331.5 1635.3 330.2 1639.7 328.9C1656.3 324 1661.5 341.9 1677.8 339.7C1683.1 339 1685.7 336.8 1690 334"/>
+        </svg>
+        <h2 class="t title" style="--x:128;--y:128.1">Nous travaillons comme un architecte.</h2>
+        <div class="slot" data-crop="1360 95 500 262"></div>
+        <div class="table" role="table">
+          <div class="row row--head" role="row"><span class="corner" role="cell"></span>
+            <div class="t t42 plain" role="columnheader" style="--x:361;--y:332.7">L’architecte</div>
+            <div class="t t42 plain" role="columnheader" style="--x:976.6;--y:332.7">Audaïa</div>
+          </div>
+          <div class="row" role="row">
+            <i class="rule" style="--x:128;--y:402;--w:1664"></i>
+            <div class="t h30" role="rowheader" style="--x:128;--y:423.8">Comprendre</div>
+            <div class="t b30" role="cell" style="--x:361;--y:423.8">Écoute votre projet, étudie le terrain</div>
+            <div class="t b30" role="cell" style="--x:976.6;--y:423.8">Étudie vos besoins, votre système et vos données</div>
+          </div>
+          <div class="row" role="row">
+            <i class="rule" style="--x:128;--y:488;--w:1664"></i>
+            <div class="t h30" role="rowheader" style="--x:128;--y:510.3">Concevoir</div>
+            <div class="t b30" role="cell" style="--x:361;--y:510.3">Trace les plans, montre une maquette</div>
+            <div class="t b30" role="cell" style="--x:976.6;--y:510.3">Choisit les cas d’usage, montre un prototype</div>
+          </div>
+          <div class="row" role="row">
+            <i class="rule" style="--x:128;--y:575;--w:1664"></i>
+            <div class="t h30" role="rowheader" style="--x:128;--y:596.8">Tout prévoir</div>
+            <div class="t b30" role="cell" style="--x:361;--y:596.8">Structure, réseaux, normes</div>
+            <div class="t b30" role="cell" style="--x:976.6;--y:596.8">Architecture, intégrations, sécurité</div>
+          </div>
+          <div class="row" role="row">
+            <i class="rule" style="--x:128;--y:661;--w:1664"></i>
+            <div class="t h30" role="rowheader" style="--x:128;--y:683.3">Diriger</div>
+            <div class="t b30" role="cell" style="--x:361;--y:683.3">Conduit et contrôle les artisans</div>
+            <div class="t b30" role="cell" style="--x:976.6;--y:683.3">Conduit et contrôle prestataires et partenaires</div>
+          </div>
+        </div>
+        <p class="t b36" style="--x:128;--y:851.65"><strong>Par rapport à un projet mené seul&nbsp;:</strong> une vision plus claire, moins de risques et un coût <br>global moindre.</p>
+        <footer class="foot"><svg class="logo logo--foot" viewBox="128.5 188 871 127.2" role="img" aria-label="Audaïa" style="--x:128.7;--y:1015.2;--w:148.6"><path d="M138.3 305.5L192.5 236.5Q201.5 226 210.5 236.5L264.7 305.5"/><path d="M296 230.3V268Q296 305.5 333.5 305.5H405.5Q443 305.5 443 268V230.3"/><path d="M482.3 230.3H592Q627 230.3 627 268Q627 305.5 592 305.5H482.3V264.5"/><path d="M661.7 305.5L715.9 236.5Q724.9 226 733.9 236.5L788.1 305.5"/><path d="M824.3 230.3V305.5"/><path d="M863.3 305.5L917.5 236.5Q926.5 226 935.5 236.5L989.7 305.5"/><circle cx="808" cy="198.4" r="10.3"/><circle cx="841" cy="198.4" r="10.3"/></svg><span class="t folio" style="--x:1792;--y:1009.77">6</span></footer>
+      </div></div>
+    </section>
+    <section class="page" id="p7" data-page="7">
+      <div class="screen"><div class="stage">
+        <svg class="art" viewBox="0 0 1920 1080" aria-hidden="true" focusable="false">
+          <path class="main" d="M0 690H190C206.5 690 210 680.6 210 666V646H144C133.6 646 130 642.5 130 632V544C130 533.6 133.5 530 144 530H296C306.4 530 310 533.5 310 544V632C310 642.4 306.5 646 296 646H230V666C230 680.6 233.5 690 250 690H430C446.5 690 450 680.6 450 666V646H384C373.6 646 370 642.5 370 632V544C370 533.6 373.5 530 384 530H536C546.4 530 550 533.5 550 544V632C550 642.4 546.5 646 536 646H470V666C470 680.6 473.5 690 490 690H630C678.2 690 676 648.9 676.9 613.3C677.8 577.1 685.8 540.8 722 524.1C728.2 521.4 733.4 514.2 733.4 503A41.5 41.5 0 1 1 753.2 503C753.2 514.2 758.2 520.4 763.2 525C763.6 525.4 766.9 527.9 767.8 528.8C772.6 533.1 776.8 538.7 780.8 543.7C786 550.3 791 557.5 796.6 563.7C814.1 583.3 830.8 591 857 591H905V690H1010L1070 560L1140 620L1220 475L1300 690H1530C1560.2 690 1568 678.6 1568 650V618C1568 591.1 1548.7 570 1535.5 548.3C1522.2 526.4 1514.2 503.2 1516.3 477.3C1519.9 433.5 1556.3 399.9 1600.2 400C1624.1 400.1 1646.1 410.1 1662.3 427.7C1673.4 439.8 1680.6 455.4 1683 471.7C1684.4 481.2 1684.2 491.2 1682.8 500.7C1680.5 516.1 1675.4 529.2 1667.8 542.7C1654.4 566.4 1632 589.3 1632 618V650C1632 678.6 1639.7 690 1670 690H1920"/>
+          <circle class="node paper" cx="1070" cy="560" r="10"/>
+          <circle class="node paper" cx="1140" cy="620" r="10"/>
+          <circle class="node paper" cx="1220" cy="475" r="10"/>
+          <path class="base" d="M1568 618H1632"/>
+          <path class="ray" d="M1486 480H1454"/>
+          <path class="ray" d="M1520 394L1500 371"/>
+          <path class="ray" d="M1600 372V340"/>
+          <path class="ray" d="M1680 394L1700 371"/>
+          <path class="ray" d="M1714 480H1746"/>
+        </svg>
+        <h2 class="t title" style="--x:128;--y:128.1">Tirer toute la valeur de vos systèmes existants</h2>
+        <div class="cols cols--flow">
+          <div class="col col--pair" data-crop="90 505 500 200">
+            <h3 class="t t42" style="--x:130;--y:722.55">Gestion</h3>
+            <h3 class="t t42" style="--x:370;--y:722.55">Relation client</h3>
+          </div>
+          <div class="col" data-crop="566 400 420 305">
+            <svg class="logo logo--label" viewBox="128.5 188 871 127.2" role="img" aria-label="Audaïa" style="--x:700.5;--y:734.3;--w:188.5"><path d="M138.3 305.5L192.5 236.5Q201.5 226 210.5 236.5L264.7 305.5"/><path d="M296 230.3V268Q296 305.5 333.5 305.5H405.5Q443 305.5 443 268V230.3"/><path d="M482.3 230.3H592Q627 230.3 627 268Q627 305.5 592 305.5H482.3V264.5"/><path d="M661.7 305.5L715.9 236.5Q724.9 226 733.9 236.5L788.1 305.5"/><path d="M824.3 230.3V305.5"/><path d="M863.3 305.5L917.5 236.5Q926.5 226 935.5 236.5L989.7 305.5"/><circle cx="808" cy="198.4" r="10.3"/><circle cx="841" cy="198.4" r="10.3"/></svg>
+          </div>
+          <div class="col" data-crop="960 440 390 265">
+            <h3 class="t t42" style="--x:1010;--y:722.55">Relie vos données <br>et leur donne du sens</h3>
+          </div>
+          <div class="col" data-crop="1390 325 420 380">
+            <h3 class="t t42" style="--x:1500;--y:722.55">Éclaire <br>vos décisions</h3>
+          </div>
+        </div>
+        <p class="t b36" style="--x:128;--y:860.35">Vos systèmes restent en place. <br>Avec l’aide de l’IA, Audaïa conçoit l’ajout qui les éclaire et propose une architecture pour l’intégrer.</p>
+        <footer class="foot"><svg class="logo logo--foot" viewBox="128.5 188 871 127.2" role="img" aria-label="Audaïa" style="--x:128.7;--y:1015.2;--w:148.6"><path d="M138.3 305.5L192.5 236.5Q201.5 226 210.5 236.5L264.7 305.5"/><path d="M296 230.3V268Q296 305.5 333.5 305.5H405.5Q443 305.5 443 268V230.3"/><path d="M482.3 230.3H592Q627 230.3 627 268Q627 305.5 592 305.5H482.3V264.5"/><path d="M661.7 305.5L715.9 236.5Q724.9 226 733.9 236.5L788.1 305.5"/><path d="M824.3 230.3V305.5"/><path d="M863.3 305.5L917.5 236.5Q926.5 226 935.5 236.5L989.7 305.5"/><circle cx="808" cy="198.4" r="10.3"/><circle cx="841" cy="198.4" r="10.3"/></svg><span class="t folio" style="--x:1792;--y:1009.77">7</span></footer>
+      </div></div>
+    </section>
+    <section class="page" id="p8" data-page="8">
+      <div class="screen"><div class="stage">
+        <svg class="art" viewBox="0 0 1920 1080" aria-hidden="true" focusable="false">
+          <path class="main" d="M0 708H1390C1400.7 705.8 1407.8 704.8 1417.3 698.2C1447.6 677.1 1452 629.1 1452 595V512C1450.4 512.6 1447.6 514 1445.8 514.8C1438.9 517.6 1432 519.7 1424.8 521.2C1387.4 529 1341.4 518.6 1320.8 483.8C1313 470.6 1313.2 463.4 1312 449C1310 447.7 1307.5 446.1 1305.3 444.7C1295.1 438.4 1289.9 434.8 1282.8 424.8C1261.6 394.8 1272.1 352.9 1304.7 335.6C1315.3 330 1322.6 329.6 1334 328C1336.1 315.4 1336.6 308.7 1342.5 296.8C1361.8 258.3 1409.3 236.1 1451.3 244.1C1461.6 246.1 1471.6 249.8 1480.3 255.9C1483 257.8 1485.5 260.3 1488 262C1499.7 255.8 1505.3 252 1518.7 248.9C1560.2 239 1609.5 256.6 1625.9 298.2C1630.1 308.9 1630.4 316.1 1630.7 327.2C1630.8 330.2 1630.9 333.4 1631 336C1642.3 339.9 1650.7 342.1 1660.3 350.1C1689.9 374.3 1691.9 417.2 1660.8 441C1652.1 447.7 1645.8 448.8 1636 452C1633.6 465.3 1632.9 473.2 1625.4 485.2C1605.2 517.8 1564.1 527.8 1528.3 521C1517 518.9 1510.4 516 1500 512V595C1500 629.3 1504.4 677.6 1535.2 698.5C1544.6 705 1551.4 705.8 1562 708H1734V688H1710L1728 650H1718L1740 596L1762 650H1752L1770 688H1746V708H1804V688H1780L1798 650H1788L1810 596L1832 650H1822L1840 688H1816V708H1874V688H1850L1868 650H1858L1880 596L1902 650H1892L1910 688H1886V708H1920"/>
+          <path class="trunk" d="M1476 822V382"/>
+          <path class="branch" d="M1476 451L1426 402"/>
+          <path class="branch" d="M1476 427L1530 377"/>
+          <path class="root" d="M1476 735C1476 757.7 1473.8 747.8 1471.9 755.3C1470.3 761.3 1462.3 769.7 1457.3 773.3C1447.7 780.5 1432 783.8 1420.3 785.2C1414.7 785.8 1408.7 785.8 1403.3 786.8C1383.5 790.6 1374 801.6 1374 822"/>
+          <path class="root" d="M1476 735C1476 757.7 1478.2 747.8 1480.1 755.3C1481.7 761.3 1489.7 769.7 1494.7 773.3C1504.3 780.5 1520 783.8 1531.7 785.2C1537.3 785.8 1543.3 785.8 1548.7 786.8C1568.5 790.6 1578 801.6 1578 822"/>
+          <path class="db" d="M1342 832V885C1345.5 896.6 1402.5 896.6 1406 885V832"/>
+          <path class="dbtop" d="M1342 832C1343.8 820.1 1404.2 820.1 1406 832C1405.3 836.9 1400.8 836.5 1396.8 838.2C1395.3 838.9 1390.6 839.6 1388.8 839.9C1378.9 841.4 1364.5 841.3 1354.8 839.1C1353.1 838.7 1344.5 836.4 1343.7 835.4C1342.2 833.7 1342.8 837.2 1342 832"/>
+          <path class="dbmid" d="M1342 858.5C1343.2 862.4 1341.9 859.9 1343.2 861.6C1344.3 863.1 1352.2 865.3 1354.2 865.8C1363.5 868.1 1378.8 868.2 1388.2 866.8C1389.9 866.6 1394.9 865.8 1396.3 865.2C1401 863.2 1404.3 864 1406 858.5"/>
+          <path class="db" d="M1444 832V885C1447.5 896.6 1504.5 896.6 1508 885V832"/>
+          <path class="dbtop" d="M1444 832C1445.8 820.1 1506.2 820.1 1508 832C1507.3 836.9 1502.8 836.5 1498.8 838.2C1497.3 838.9 1492.6 839.6 1490.8 839.9C1480.9 841.4 1466.5 841.3 1456.8 839.1C1455.1 838.7 1446.5 836.4 1445.7 835.4C1444.2 833.7 1444.8 837.2 1444 832"/>
+          <path class="dbmid" d="M1444 858.5C1445.2 862.4 1443.9 859.9 1445.2 861.6C1446.3 863.1 1454.2 865.3 1456.2 865.8C1465.5 868.1 1480.8 868.2 1490.2 866.8C1491.9 866.6 1496.9 865.8 1498.3 865.2C1503 863.2 1506.3 864 1508 858.5"/>
+          <path class="db" d="M1546 832V885C1549.5 896.6 1606.5 896.6 1610 885V832"/>
+          <path class="dbtop" d="M1546 832C1547.8 820.1 1608.2 820.1 1610 832C1609.3 836.9 1604.8 836.5 1600.8 838.2C1599.3 838.9 1594.6 839.6 1592.8 839.9C1582.9 841.4 1568.5 841.3 1558.8 839.1C1557.1 838.7 1548.5 836.4 1547.7 835.4C1546.2 833.7 1546.8 837.2 1546 832"/>
+          <path class="dbmid" d="M1546 858.5C1547.2 862.4 1545.9 859.9 1547.2 861.6C1548.3 863.1 1556.2 865.3 1558.2 865.8C1567.5 868.1 1582.8 868.2 1592.2 866.8C1593.9 866.6 1598.9 865.8 1600.3 865.2C1605 863.2 1608.3 864 1610 858.5"/>
+          <g class="g-leaf g-leaf1"><path class="leaf1" d="M1264 543.5C1264.6 538.4 1264.5 535.9 1266.4 531.2C1270.7 520.7 1281.7 514.7 1292.7 514.7C1296.6 514.7 1299.9 515.4 1303.7 516C1302 528.6 1298.5 537.7 1286.3 543.8C1283.8 545 1279 546.3 1276.3 546.2C1269.8 546 1270.4 545.6 1264 543.5Z"/><path class="leaf1-v" d="M1257.5 548.5L1289 526.3"/></g>
+          <g class="g-leaf g-leaf2"><path class="leaf2" d="M1245.5 653.5C1250.8 650.4 1251.5 649.7 1257.2 648.2C1267.6 645.5 1278.7 651.7 1285 659.6C1287.3 662.5 1289.2 666.7 1290.8 670C1286.4 672.4 1284.7 673.5 1279.8 674.8C1270 677.3 1257.2 674.1 1251 665.8C1246.9 660.3 1247.6 660.1 1245.5 653.5Z"/><path class="leaf2-v" d="M1237.8 651L1273.7 664"/></g>
+          <g class="g-leaf g-leaf3"><path class="leaf3" d="M1671.5 515C1678.3 513.3 1677 512.9 1683.8 513.2C1694.9 513.8 1704 524.1 1707 534.2C1708.2 538.1 1708.2 541.6 1708.5 545.5C1696.7 546.9 1686.9 546.2 1678.2 536.9C1676.1 534.6 1673.7 530.8 1672.8 527.8C1670.9 521.7 1671.5 521.6 1671.5 515Z"/><path class="leaf3-v" d="M1665.3 509.3L1694.7 534.2"/></g>
+          <g class="g-leaf"><path class="hash1" d="M1204.8 585.5L1237.5 578.5M1205.7 598.5L1238.2 591.7M1214.5 572L1215.8 606.7M1228.3 569L1229.5 603.7"/></g>
+          <g class="g-leaf"><path class="code" d="M1316.5 587.2L1304.7 603.8L1322.8 612.7M1338.5 576.7L1333.5 615.2M1349.2 579.2L1367.3 588.2L1355.6 604.5"/></g>
+          <g class="g-leaf"><path class="brace" d="M1606 558.5C1604.1 558.6 1602.4 558.2 1600.6 558.9C1593.4 561.3 1596.3 571.3 1591.4 573.2C1589 574.2 1589 573.4 1586.2 573M1586.2 573C1590.1 574.2 1589.4 572.7 1591.8 576.1C1593.9 579.2 1588.1 588 1594.1 592C1596.5 593.7 1595.4 592.6 1598.7 594M1621.2 562C1623.9 563.1 1624.1 562.5 1626.3 564.3C1631.7 568.9 1625.9 577.5 1628.3 580.3C1631.5 584 1628.6 581.1 1633.7 583M1633.7 583C1630.1 582.6 1631.1 581.7 1628.1 583C1624.1 584.8 1626 595.9 1618.9 597.2C1615.8 597.8 1618 597.2 1613.8 597.2"/></g>
+          <g class="g-leaf"><path class="hash2" d="M1649.7 638.3L1682.2 646.2M1644.7 650.3L1677 658.5M1664.3 630.5L1650.2 662M1677.8 633.7L1663.7 665.4"/></g>
+        </svg>
+        <h2 class="t title" style="--x:128;--y:128.1">Notre conviction&nbsp;:</h2>
+        <p class="t t88" style="--x:128;--y:292.75">Vos données bien structurées <br>restent. Le code, lui, se <br>remplace.</p>
+        <div class="slot" data-crop="1190 225 730 685"></div>
+        <h3 class="t t52" style="--x:128;--y:751.9;--ls:-.0184em">Pour se différencier&nbsp;: du <span class="nb">sur-mesure</span></h3>
+        <p class="t b32 mute" style="--x:128;--y:834.8">Relation client, aide à la décision&nbsp;: l’outil s’adapte à votre métier, comme <br>un arbre à son climat.</p>
+        <footer class="foot"><svg class="logo logo--foot" viewBox="128.5 188 871 127.2" role="img" aria-label="Audaïa" style="--x:128.7;--y:1015.2;--w:148.6"><path d="M138.3 305.5L192.5 236.5Q201.5 226 210.5 236.5L264.7 305.5"/><path d="M296 230.3V268Q296 305.5 333.5 305.5H405.5Q443 305.5 443 268V230.3"/><path d="M482.3 230.3H592Q627 230.3 627 268Q627 305.5 592 305.5H482.3V264.5"/><path d="M661.7 305.5L715.9 236.5Q724.9 226 733.9 236.5L788.1 305.5"/><path d="M824.3 230.3V305.5"/><path d="M863.3 305.5L917.5 236.5Q926.5 226 935.5 236.5L989.7 305.5"/><circle cx="808" cy="198.4" r="10.3"/><circle cx="841" cy="198.4" r="10.3"/></svg><span class="t folio" style="--x:1792;--y:1009.77">8</span></footer>
+      </div></div>
+    </section>
+    <section class="page" id="p9" data-page="9">
+      <div class="screen"><div class="stage">
+        <svg class="art" viewBox="0 0 1920 1080" aria-hidden="true" focusable="false">
+          <path class="main" d="M0 526H180V436H360V526H470A110 110 0 0 1 690 526H1027C1048.8 526 1081 523.5 1081 495V483.5A74 74 0 1 1 1099 483.5V495C1099 523.5 1131.2 526 1153 526H1240V386H1330L1360 416V526H1920"/>
+          <path class="box" d="M225 436V346H315V436"/>
+          <path class="tape" d="M255 346V370H285V346"/>
+          <path class="tape" d="M210 436V460H240V436"/>
+          <path class="tape" d="M300 436V460H330V436"/>
+          <path class="div" d="M270 436V526"/>
+          <path class="tick" d="M500 496L516 502"/>
+          <path class="tick" d="M580 436V454"/>
+          <path class="tick" d="M660 496L644 502"/>
+          <path class="needle" d="M580 526L634 458"/>
+          <path class="mer" d="M1090 336A32 74 0 0 0 1090 484A32 74 0 0 0 1090 336Z"/>
+          <path class="par" d="M1016 410H1164"/>
+          <path class="par" d="M1028 370C1033.9 372.2 1039 374.3 1045.2 375.6C1075.1 381.9 1100.3 382 1130.2 376.6C1138.2 375.2 1144.5 372.7 1152 370"/>
+          <path class="par" d="M1028 450C1033.9 447.8 1039 445.7 1045.2 444.4C1075.1 438.1 1100.3 438 1130.2 443.4C1138.2 444.8 1144.5 447.3 1152 450"/>
+          <path class="fold" d="M1330 386V416H1360"/>
+          <path class="check" d="M1264 440L1271 448L1286 432"/>
+          <path class="item" d="M1300 440H1336"/>
+          <path class="check" d="M1264 468L1271 476L1286 460"/>
+          <path class="item" d="M1300 468H1336"/>
+          <path class="check" d="M1264 496L1271 504L1286 488"/>
+          <path class="item" d="M1300 496H1336"/>
+        </svg>
+        <h2 class="t title" style="--x:128;--y:128.1">Ils font déjà appel à Audaïa&nbsp;:</h2>
+        <div class="cols cols--two">
+          <div class="col" data-crop="130 325 610 215">
+            <h3 class="t t52" style="--x:128;--y:584">Un grand acteur du retail</h3>
+            <h4 class="t h30" style="--x:128;--y:667.05">Approvisionnements</h4>
+            <p class="t b30 mute" style="--x:128;--y:709.8">Un cas d’usage concret, dans le métier du client.</p>
+            <h4 class="t h30" style="--x:128;--y:774.05">Tableau de bord opérationnel</h4>
+            <p class="t b30 mute" style="--x:128;--y:816.8">Un outil pour suivre les opérations.</p>
+          </div>
+          <div class="col" data-crop="885 325 610 215">
+            <h3 class="t t52" style="--x:992;--y:584">Une organisation internationale</h3>
+            <h4 class="t h30" style="--x:992;--y:667.05">Plan stratégique et politique SI</h4>
+            <p class="t b30 mute" style="--x:992;--y:709.8">De la rédaction du plan à celle de la politique.</p>
+            <h4 class="t h30" style="--x:992;--y:774.05">Adoption de l’IA</h4>
+            <p class="t b30 mute" style="--x:992;--y:817.05">Un accompagnement pour que les équipes se <br>concentrent sur les tâches à valeur ajoutée.</p>
+          </div>
+        </div>
+        <footer class="foot"><svg class="logo logo--foot" viewBox="128.5 188 871 127.2" role="img" aria-label="Audaïa" style="--x:128.7;--y:1015.2;--w:148.6"><path d="M138.3 305.5L192.5 236.5Q201.5 226 210.5 236.5L264.7 305.5"/><path d="M296 230.3V268Q296 305.5 333.5 305.5H405.5Q443 305.5 443 268V230.3"/><path d="M482.3 230.3H592Q627 230.3 627 268Q627 305.5 592 305.5H482.3V264.5"/><path d="M661.7 305.5L715.9 236.5Q724.9 226 733.9 236.5L788.1 305.5"/><path d="M824.3 230.3V305.5"/><path d="M863.3 305.5L917.5 236.5Q926.5 226 935.5 236.5L989.7 305.5"/><circle cx="808" cy="198.4" r="10.3"/><circle cx="841" cy="198.4" r="10.3"/></svg><span class="t folio" style="--x:1792;--y:1009.77">9</span></footer>
+      </div></div>
+    </section>
+    <section class="page" id="p10" data-page="10">
+      <div class="screen"><div class="stage">
+        <svg class="art" viewBox="0 0 1920 1080" aria-hidden="true" focusable="false">
+          <path class="main" d="M0 610H560V500H670V610H1002L1037 540L1087 460L1137 540L1172 610H1484V526H1424V460H1564L1596 493L1564 526H1500V610H1920"/>
+          <path class="bubble" d="M168 609L162 570H140C132.4 570 128 565.6 128 558V472C128 464.4 132.3 460 140 460H306C313.6 460 318 464.3 318 472V558C318 565.6 313.6 570 306 570H204Z"/>
+          <path class="word" d="M172 515H274"/>
+          <path class="cube" d="M560 500L604 460H714L670 500"/>
+          <path class="cube" d="M714 460V570L670 610"/>
+          <path class="link" d="M1037 540H1137"/>
+          <circle class="node paper" cx="1037" cy="540" r="13"/>
+          <circle class="node paper" cx="1087" cy="460" r="13"/>
+          <circle class="node paper" cx="1137" cy="540" r="13"/>
+        </svg>
+        <h2 class="t title" style="--x:128;--y:128.1">Ce qui nous distingue</h2>
+        <p class="t t56" style="--x:128;--y:237.7;--ls:-.025em">Un bon architecte se reconnaît à la clarté de ses plans.</p>
+        <div class="cols">
+          <div class="col" data-crop="23 430 400 195">
+            <h3 class="t t42" style="--x:128;--y:650.55">Des mots simples</h3>
+            <p class="t b30 mute" style="--x:128;--y:720.2">Nous parlons avec votre <br>vocabulaire, pour que tout <br>soit clair pour vous.</p>
+          </div>
+          <div class="col" data-crop="437 430 400 195">
+            <h3 class="t t42" style="--x:560;--y:650.55">Du concret</h3>
+            <p class="t b30 mute" style="--x:560;--y:720.2">Vous jugez la valeur sur <br>un cas d’usage réel.</p>
+          </div>
+          <div class="col" data-crop="887 430 400 195">
+            <h3 class="t t42" style="--x:992;--y:650.55">Un réseau d’experts</h3>
+            <p class="t b30 mute" style="--x:992;--y:720.2">Nous mobilisons nos <br>experts métier et IA pour <br>contribuer à votre <br>transformation.</p>
+          </div>
+          <div class="col" data-crop="1310 430 400 195">
+            <h3 class="t t42" style="--x:1424;--y:650.55">Une vision claire</h3>
+            <p class="t b30 mute" style="--x:1424;--y:720.2">Vous savez où aller, <br>par quoi commencer <br>et comment mesurer <br>la valeur.</p>
+          </div>
+        </div>
+        <footer class="foot"><svg class="logo logo--foot" viewBox="128.5 188 871 127.2" role="img" aria-label="Audaïa" style="--x:128.7;--y:1015.2;--w:148.6"><path d="M138.3 305.5L192.5 236.5Q201.5 226 210.5 236.5L264.7 305.5"/><path d="M296 230.3V268Q296 305.5 333.5 305.5H405.5Q443 305.5 443 268V230.3"/><path d="M482.3 230.3H592Q627 230.3 627 268Q627 305.5 592 305.5H482.3V264.5"/><path d="M661.7 305.5L715.9 236.5Q724.9 226 733.9 236.5L788.1 305.5"/><path d="M824.3 230.3V305.5"/><path d="M863.3 305.5L917.5 236.5Q926.5 226 935.5 236.5L989.7 305.5"/><circle cx="808" cy="198.4" r="10.3"/><circle cx="841" cy="198.4" r="10.3"/></svg><span class="t folio" style="--x:1792;--y:1009.77">10</span></footer>
+      </div></div>
+    </section>
+    <section class="page" id="p11" data-page="11">
+      <div class="screen"><div class="stage">
+        <svg class="art" viewBox="0 0 1920 1080" aria-hidden="true" focusable="false">
+          <path class="main" d="M0 690H252C268.1 690 265.9 662.9 266.2 651.8C266.6 639.5 268.2 618 280.1 611.1C282.7 609.6 285.2 607 285.2 601.5A20.2 20.2 0 1 1 294.8 601.5C294.8 607 297.3 609.6 299.9 611.1C311.9 618 313.4 639.9 313.8 652.2C314 663.3 312 690 328 690H472C488.1 690 485.9 662.9 486.2 651.8C486.6 639.5 488.2 618 500.1 611.1C502.7 609.6 505.2 607 505.2 601.5A20.2 20.2 0 1 1 514.8 601.5C514.8 607 517.3 609.6 519.9 611.1C531.9 618 533.4 639.9 533.8 652.2C534 663.3 532 690 548 690H692C708.1 690 705.9 662.9 706.2 651.8C706.6 639.5 708.2 618 720.1 611.1C722.7 609.6 725.2 607 725.2 601.5A20.2 20.2 0 1 1 734.8 601.5C734.8 607 737.3 609.6 739.9 611.1C751.9 618 753.4 639.9 753.8 652.2C754 663.3 752 690 768 690H900C924.9 690 921.8 647.6 922.2 630.3C922.6 609.4 924.9 575.8 945.2 564.1C949.4 561.7 952.4 557.9 952.4 549.3A32 32 0 1 1 967.6 549.3C967.6 557.9 970.6 561.7 974.8 564.1C995.1 575.8 997.4 609.4 997.8 630.3C998.2 647.5 995.2 690 1020 690H1152C1168.1 690 1165.9 662.9 1166.2 651.8C1166.6 639.5 1168.2 618 1180.1 611.1C1182.7 609.6 1185.2 607 1185.2 601.5A20.2 20.2 0 1 1 1194.8 601.5C1194.8 607 1197.3 609.6 1199.9 611.1C1211.9 618 1213.4 639.9 1213.8 652.2C1214 663.3 1212 690 1228 690H1372C1388.1 690 1385.9 662.9 1386.2 651.8C1386.6 639.5 1388.2 618 1400.1 611.1C1402.7 609.6 1405.2 607 1405.2 601.5A20.2 20.2 0 1 1 1414.8 601.5C1414.8 607 1417.3 609.6 1419.9 611.1C1431.9 618 1433.4 639.9 1433.8 652.2C1434 663.3 1432 690 1448 690H1592C1608.1 690 1605.9 662.9 1606.2 651.8C1606.6 639.5 1608.2 618 1620.1 611.1C1622.7 609.6 1625.2 607 1625.2 601.5A20.2 20.2 0 1 1 1634.8 601.5C1634.8 607 1637.3 609.6 1639.9 611.1C1651.9 618 1653.4 639.9 1653.8 652.2C1654 663.3 1652 690 1668 690H1920"/>
+        </svg>
+        <h2 class="t title" style="--x:128;--y:128.1">Un architecte, et tout un réseau d’experts métiers</h2>
+        <p class="t t72" style="--x:128;--y:232.75">XMP-Consult</p>
+        <p class="t b36" style="--x:128;--y:333.9">Le fondateur d’Audaïa est membre de ce collectif de 130 consultants indépendants, tous issus de l’X, <br>des Mines, des Ponts et de grandes écoles de commerce.</p>
+        <div class="slot" data-crop="635 470 650 235" data-pan="180 1740"></div>
+        <div class="cols cols--three">
+          <div class="col">
+            <h3 class="t t42" style="--x:128;--y:730.55">Une solide expérience</h3>
+            <p class="t b30 mute" style="--x:128;--y:800.2">Des cadres de haut niveau, qui ont <br>exercé des responsabilités dans de <br>grands groupes.</p>
+          </div>
+          <div class="col">
+            <h3 class="t t42" style="--x:704;--y:730.55">Tous les domaines</h3>
+            <p class="t b30 mute" style="--x:704;--y:800.2">Nous trouvons avec vous l’expert <br>dont votre projet a besoin.</p>
+          </div>
+          <div class="col">
+            <h3 class="t t42" style="--x:1280;--y:730.55">Un seul contact</h3>
+            <p class="t b30 mute" style="--x:1280;--y:800.2">Audaïa coordonne, et vous gardez <br>un interlocuteur unique.</p>
+          </div>
+        </div>
+        <footer class="foot"><svg class="logo logo--foot" viewBox="128.5 188 871 127.2" role="img" aria-label="Audaïa" style="--x:128.7;--y:1015.2;--w:148.6"><path d="M138.3 305.5L192.5 236.5Q201.5 226 210.5 236.5L264.7 305.5"/><path d="M296 230.3V268Q296 305.5 333.5 305.5H405.5Q443 305.5 443 268V230.3"/><path d="M482.3 230.3H592Q627 230.3 627 268Q627 305.5 592 305.5H482.3V264.5"/><path d="M661.7 305.5L715.9 236.5Q724.9 226 733.9 236.5L788.1 305.5"/><path d="M824.3 230.3V305.5"/><path d="M863.3 305.5L917.5 236.5Q926.5 226 935.5 236.5L989.7 305.5"/><circle cx="808" cy="198.4" r="10.3"/><circle cx="841" cy="198.4" r="10.3"/></svg><span class="t folio" style="--x:1792;--y:1009.77">11</span></footer>
+      </div></div>
+    </section>
+    <section class="page" id="p12" data-page="12">
+      <div class="screen"><div class="stage">
+        <svg class="art" viewBox="0 0 1920 1080" aria-hidden="true" focusable="false">
+          <path class="main" d="M0 550H172C187.1 550 194 546 194 530V516H140C132.4 516 128 511.6 128 504V452C128 444.4 132.3 440 140 440H266C273.6 440 278 444.3 278 452V504C278 511.6 273.6 516 266 516H212V530C212 546 218.9 550 234 550H610C600.4 543.7 594.8 540.8 586.7 533.2C570.3 517.8 560 497.8 560 475V438L614 418L668 438V475C668 497.8 657.7 517.7 641.3 533.2C633.2 540.8 627.6 543.7 618 550H992V440H1192V550H1424V430H1472V460H1520V490H1568V520H1616V550H1920"/>
+          <path class="antenna" d="M203 440V424"/>
+          <circle class="bulbdot ink" cx="203" cy="420" r="7.5"/>
+          <circle class="eye ink" cx="178" cy="478" r="7.5"/>
+          <circle class="eye ink" cx="228" cy="478" r="7.5"/>
+          <path class="tickmark" d="M592 478L608 494L638 460"/>
+          <path class="puzzle" d="M1092 440V477.5C1097.3 475.5 1102.9 472.8 1108.8 473.3C1133.6 475.4 1134.6 512.5 1110.3 516.6C1104 517.7 1097.6 514.6 1092 512.5V550"/>
+        </svg>
+        <h2 class="t title title--two" style="--x:128;--y:128.5">Des applications réalisées et maintenues par nos <br>partenaires, contrôlées par Audaïa.</h2>
+        <p class="t t44" style="--x:128;--y:279.75">Un réseau d’experts techniques, maîtres d’œuvre de votre solution.</p>
+        <div class="cols">
+          <div class="col" data-crop="3 400 400 165">
+            <h3 class="t t42" style="--x:128;--y:578.55">IA</h3>
+            <p class="t b28 mute" style="--x:128;--y:640.65">Des assistants qui aident vos <br>équipes au quotidien.</p>
+          </div>
+          <div class="col" data-crop="414 400 400 165">
+            <h3 class="t t42" style="--x:556;--y:578.55">Cybersécurité</h3>
+            <p class="t b28 mute" style="--x:556;--y:640.65">Vos données et vos accès <br>sont bien protégés.</p>
+          </div>
+          <div class="col" data-crop="892 400 400 165">
+            <h3 class="t t42" style="--x:984;--y:578.55">Intégration</h3>
+            <p class="t b28 mute" style="--x:984;--y:640.65">La solution fonctionne avec <br>vos outils actuels.</p>
+          </div>
+          <div class="col" data-crop="1320 400 400 165">
+            <h3 class="t t42" style="--x:1412;--y:578.55">Maîtrise des coûts</h3>
+            <p class="t b28 mute" style="--x:1412;--y:641.15">Vos abonnements <br>informatiques au juste prix.</p>
+          </div>
+        </div>
+        <i class="rule" style="--x:128;--y:790;--w:1664"></i>
+        <div class="cols cols--three">
+          <div class="col">
+            <h3 class="t t42" style="--x:128;--y:820.55">Ils réalisent</h3>
+            <p class="t b30 mute" style="--x:128;--y:882.2">Les partenaires du réseau mettent <br>en place la solution.</p>
+          </div>
+          <div class="col">
+            <h3 class="t t42" style="--x:704;--y:820.55">Ils maintiennent</h3>
+            <p class="t b30 mute" style="--x:704;--y:882.2">Ils la suivent, la corrigent et la <br>mettent à jour.</p>
+          </div>
+          <div class="col">
+            <h3 class="t t42" style="--x:1280;--y:820.55">Avec vos prestataires</h3>
+            <p class="t b30 mute" style="--x:1280;--y:882.2">Nous travaillons aussi avec ceux que <br>vous avez déjà.</p>
+          </div>
+        </div>
+        <footer class="foot"><svg class="logo logo--foot" viewBox="128.5 188 871 127.2" role="img" aria-label="Audaïa" style="--x:128.7;--y:1015.2;--w:148.6"><path d="M138.3 305.5L192.5 236.5Q201.5 226 210.5 236.5L264.7 305.5"/><path d="M296 230.3V268Q296 305.5 333.5 305.5H405.5Q443 305.5 443 268V230.3"/><path d="M482.3 230.3H592Q627 230.3 627 268Q627 305.5 592 305.5H482.3V264.5"/><path d="M661.7 305.5L715.9 236.5Q724.9 226 733.9 236.5L788.1 305.5"/><path d="M824.3 230.3V305.5"/><path d="M863.3 305.5L917.5 236.5Q926.5 226 935.5 236.5L989.7 305.5"/><circle cx="808" cy="198.4" r="10.3"/><circle cx="841" cy="198.4" r="10.3"/></svg><span class="t folio" style="--x:1792;--y:1009.77">12</span></footer>
+      </div></div>
+    </section>
+    <section class="page" id="p13" data-page="13">
+      <div class="screen"><div class="stage">
+        <svg class="art" viewBox="0 0 1920 1080" aria-hidden="true" focusable="false">
+          <path class="main" d="M0 920H1435V848C1435 811.1 1449.7 778.9 1472.6 750.7C1482.4 738.8 1493.4 727.8 1504.2 716.8C1521.5 699 1545 676.8 1545 650C1545 618.8 1511.1 590.7 1491.1 569.9C1480.5 558.8 1470.4 547.5 1461.7 534.8C1444.3 509.2 1435 481 1435 450V380H1685V450C1685 480.8 1675.9 508.8 1658.6 534.2C1650 546.9 1640 558.1 1629.5 569.2C1609.4 590.2 1575 618.7 1575 650C1575 676.6 1598.1 698.6 1615.3 716.2C1626.4 727.6 1637.7 738.8 1647.7 751.2C1670.5 779.3 1685 811.4 1685 848V920H1920"/>
+          <path class="sand" d="M1447 490C1449.7 489.5 1452.5 488.8 1455.2 488.4C1464.9 486.7 1475.4 486.3 1485.2 486.7C1508.7 487.8 1531.5 494.3 1555.3 493.3C1568.2 492.8 1577.8 490.3 1590.2 487.6C1602.2 485.1 1615 483 1627.2 482.5C1639.6 482.1 1650.4 483.3 1662.3 486.6C1665.9 487.6 1669.4 488.9 1673 490"/>
+          <path class="stream" d="M1560 610V830"/>
+          <path class="pile" d="M1450 920C1457.3 906.4 1463.9 894.9 1473.8 882.7C1492.7 859.4 1528.2 830 1560 830C1591.6 830 1626.8 859.1 1645.8 882.2C1655.8 894.5 1662.5 906.2 1670 920"/>
+        </svg>
+        <h2 class="t title" style="--x:128;--y:128.1">Par où commencer&nbsp;?</h2>
+        <p class="t t80" style="--x:128;--y:288.5">Montrez-nous une tâche qui vous <br>fait perdre du temps, ou un <br>problème que vos outils n’ont pas <br>encore résolu.</p>
+        <div class="slot" data-crop="1235 365 650 570"></div>
+        <p class="t b36" style="--x:128;--y:695.95">Puis choisissons ensemble le projet qui a le plus de sens.</p>
+        <p class="t b36" style="--x:128;--y:773.6"><strong>Petit ou grand, peu importe&nbsp;:</strong> nous nous concentrons là où Audaïa <br>vous apportera le plus de valeur.</p>
+        <footer class="foot"><svg class="logo logo--foot" viewBox="128.5 188 871 127.2" role="img" aria-label="Audaïa" style="--x:128.7;--y:1015.2;--w:148.6"><path d="M138.3 305.5L192.5 236.5Q201.5 226 210.5 236.5L264.7 305.5"/><path d="M296 230.3V268Q296 305.5 333.5 305.5H405.5Q443 305.5 443 268V230.3"/><path d="M482.3 230.3H592Q627 230.3 627 268Q627 305.5 592 305.5H482.3V264.5"/><path d="M661.7 305.5L715.9 236.5Q724.9 226 733.9 236.5L788.1 305.5"/><path d="M824.3 230.3V305.5"/><path d="M863.3 305.5L917.5 236.5Q926.5 226 935.5 236.5L989.7 305.5"/><circle cx="808" cy="198.4" r="10.3"/><circle cx="841" cy="198.4" r="10.3"/></svg><span class="t folio" style="--x:1792;--y:1009.77">13</span></footer>
+      </div></div>
+    </section>
+    <section class="page" id="p14" data-page="14">
+      <div class="screen"><div class="stage">
+        <svg class="art" viewBox="0 0 1920 1080" aria-hidden="true" focusable="false">
+          <path class="main" d="M0 468H150C169.7 468 200.3 466.6 212.4 448.9C216.1 443.6 217 436.3 217 430V397.4A66 66 0 1 1 235 397.4V430C235 436 235.9 443.2 239.2 448.3C251.2 466.6 282.1 468 302 468H716V278H956V468H1920"/>
+          <circle class="lens" cx="226" cy="332" r="54"/>
+          <path class="ferrule" d="M217 418H235"/>
+          <path class="bar" d="M206 354V336"/>
+          <path class="bar" d="M226 354V314"/>
+          <path class="bar" d="M246 354V326"/>
+          <path class="title" d="M744 308H800"/>
+          <path class="mini-deck thin" d="M730 412H941.2"/>
+          <path class="mini-cable thin" d="M747.6 412C749.4 411.3 753.8 410.2 756.7 409.1C759 408.2 765 404 766.9 402.3C767.5 401.7 768.6 400.5 769.2 399.8C772 397 773.9 394.4 776.2 391.5C776.6 391 777.4 390.2 777.7 389.8C778.2 389.1 778.7 387.9 779.2 387.1C781.6 383 783.7 379.4 785.7 375.2C786.4 373.9 786.9 372.4 787.5 371.2C787.9 370.5 788.5 369.8 788.7 369.1C789 368.5 789.1 367.5 789.4 366.8C789.8 365.5 790.4 364.1 790.9 362.9C793.4 355.9 795.5 348.9 797.3 341.7C798.5 336.9 799.3 332.4 800.4 327.5C803.3 339.5 805.8 350.1 809.9 361.8C810.4 363.2 811.1 364.7 811.5 366.1C811.7 366.6 811.8 367.5 812 368C812.4 368.8 812.8 369.3 813.2 370.1C814.2 372 815 374.2 816 376.2C817.8 380.1 819.7 383.2 821.8 386.8C822.3 387.5 822.7 388.5 823.1 389.1C823.8 390 825.9 392.5 826.7 393.4C831.4 398.6 836.9 403.4 844.4 403.4C852 403.4 857.5 398.5 862.3 393.2C863.1 392.2 865.1 389.9 865.8 388.9C866.1 388.4 866.8 387.2 867.1 386.6C869.1 383.1 870.9 380.1 872.7 376.4C873.7 374.5 874.5 372.3 875.5 370.3C875.9 369.6 876.4 368.8 876.7 368.2C877 367.5 877.1 366.6 877.3 365.9C877.7 364.6 878.3 363.2 878.8 362C882.9 350.2 885.5 339.7 888.4 327.5C889.5 332.5 890.3 337.1 891.5 341.9C893.3 349.1 895.4 356.1 898 363.1C898.5 364.3 899.1 365.7 899.5 367C899.8 367.8 899.8 368.5 900.1 369.3C900.3 369.8 900.9 370.4 901.2 370.9C901.9 372.3 902.5 373.9 903.1 375.3C905.1 379.4 907.1 382.9 909.4 386.8C909.9 387.5 910.6 389 911 389.6C911.4 390.2 912.2 391 912.7 391.6C915.1 394.6 917 397.3 919.7 400C920.5 400.7 921.4 401.9 922.1 402.5C923.9 404 929.7 408.1 931.8 408.9C934.9 410.1 939.2 411.2 941.2 412"/>
+          <path class="mini-tower thin" d="M800.4 427.8L800.4 327.5"/>
+          <path class="mini-tower thin" d="M888.4 427.8L888.4 327.5"/>
+          <path class="dim" d="M744 440H928"/>
+          <path class="dimt" d="M744 432V448"/>
+          <path class="dimt" d="M928 432V448"/>
+          <path class="cable" d="M1310 468C1314.2 466.4 1324.1 463.8 1330.7 461.3C1336 459.3 1349.5 449.8 1353.8 446C1355.2 444.7 1357.7 441.8 1359.2 440.3C1365.5 434 1369.7 428.1 1375.1 421.3C1376 420.2 1377.7 418.4 1378.4 417.5C1379.5 415.9 1380.7 413.2 1381.8 411.3C1387.2 402.1 1392 393.9 1396.7 384.3C1398.1 381.4 1399.3 378.1 1400.7 375.3C1401.6 373.6 1402.9 372.1 1403.5 370.5C1404.1 369.1 1404.4 366.9 1404.9 365.2C1405.9 362.4 1407.3 359.2 1408.4 356.3C1414.2 340.5 1418.9 324.6 1423 308.3C1425.7 297.4 1427.6 287.2 1430 276C1436.6 303.3 1442.3 327.3 1451.7 353.8C1452.8 357 1454.4 360.6 1455.3 363.7C1455.7 364.9 1455.9 366.9 1456.4 367.9C1457.2 369.9 1458.1 370.9 1459 372.8C1461.3 377.2 1463.2 382.1 1465.4 386.7C1469.6 395.4 1473.8 402.5 1478.7 410.7C1479.7 412.3 1480.6 414.6 1481.6 416C1483.2 418.1 1487.9 423.7 1489.8 425.7C1500.5 437.6 1512.9 448.5 1530 448.5C1547.2 448.5 1559.8 437.4 1570.6 425.3C1572.6 423.1 1577.1 417.8 1578.7 415.5C1579.4 414.4 1580.8 411.7 1581.6 410.3C1586.2 402.4 1590.3 395.6 1594.3 387.2C1596.6 382.7 1598.5 377.7 1600.7 373.3C1601.5 371.6 1602.8 369.9 1603.4 368.4C1604.1 366.9 1604.3 364.9 1604.8 363.2C1605.7 360.3 1607.1 357.2 1608.1 354.3C1617.6 327.5 1623.3 303.7 1630 276C1632.5 287.3 1634.3 297.7 1637.1 308.7C1641.2 325.1 1646 340.9 1651.8 356.8C1652.9 359.7 1654.3 362.8 1655.2 365.7C1655.8 367.5 1655.9 369.2 1656.7 371C1657.1 372.1 1658.3 373.5 1659 374.7C1660.6 377.7 1662 381.5 1663.5 384.7C1668 394 1672.6 401.9 1677.8 410.7C1678.8 412.4 1680.4 415.7 1681.3 417C1682.2 418.4 1684 420.2 1685.2 421.7C1690.6 428.5 1695 434.5 1701.2 440.8C1702.9 442.4 1705.1 445 1706.7 446.4C1710.6 449.9 1723.9 459.2 1728.7 461C1735.6 463.6 1745.4 466.2 1750 468"/>
+          <path class="hanger thin" d="M1355 443.8V468"/>
+          <path class="hanger thin" d="M1380 412.8V468"/>
+          <path class="hanger thin" d="M1405 362.4V468"/>
+          <path class="hanger thin" d="M1455 359.9V468"/>
+          <path class="hanger thin" d="M1480 411.2V468"/>
+          <path class="hanger thin" d="M1505 439.2V468"/>
+          <path class="hanger thin" d="M1530 448.5V468"/>
+          <path class="hanger thin" d="M1555 439.2V468"/>
+          <path class="hanger thin" d="M1580 411.4V468"/>
+          <path class="hanger thin" d="M1605 359.8V468"/>
+          <path class="hanger thin" d="M1655 362.4V468"/>
+          <path class="hanger thin" d="M1680 412.9V468"/>
+          <path class="hanger thin" d="M1705 443.7V468"/>
+          <path class="tower" d="M1430 504L1430 276"/>
+          <path class="tower" d="M1630 504L1630 276"/>
+          <circle class="ring paper" cx="1430" cy="276" r="10"/>
+          <circle class="ring paper" cx="1630" cy="276" r="10"/>
+          <path class="wave" d="M1460 492C1463.7 489.5 1465.3 488.2 1469.7 486.9C1486.3 482 1491.5 499.9 1507.8 497.7C1513.1 497 1515.7 494.8 1520 492"/>
+          <path class="wave" d="M1540 492C1543.7 489.5 1545.3 488.2 1549.7 486.9C1566.3 482 1571.5 499.9 1587.8 497.7C1593.1 497 1595.7 494.8 1600 492"/>
+        </svg>
+        <h2 class="t title" style="--x:128;--y:128.1">Une fois le sujet choisi, trois étapes courtes&nbsp;:</h2>
+        <div class="cols cols--three">
+          <div class="col" data-crop="26 250 400 232">
+            <h3 class="t t64" style="--x:128;--y:521.9">Un jour</h3>
+            <h4 class="t h30" style="--x:128;--y:609.05">Comprendre</h4>
+            <p class="t b30 mute" style="--x:128;--y:652.05">Nous rencontrons vos équipes et <br>regardons le sujet de près.</p>
+            <i class="rule rule--dark" style="--x:128;--y:755;--w:512"></i>
+            <p class="t b30" style="--x:128;--y:770.8">Le besoin est clair et partagé.</p>
+          </div>
+          <div class="col" data-crop="636 250 400 232">
+            <h3 class="t t64" style="--x:704;--y:521.9">Une semaine</h3>
+            <h4 class="t h30" style="--x:704;--y:609.05">Concevoir</h4>
+            <p class="t b30 mute" style="--x:704;--y:652.3">Avec l’IA, la solution prend forme <br>immédiatement, sous vos yeux.</p>
+            <i class="rule rule--dark" style="--x:704;--y:755;--w:512"></i>
+            <p class="t b30" style="--x:704;--y:770.8">Vous voyez le résultat et son coût.</p>
+          </div>
+          <div class="col" data-crop="1280 250 500 265">
+            <h3 class="t t64" style="--x:1280;--y:521.9">Un mois</h3>
+            <h4 class="t h30" style="--x:1280;--y:609.05">Déployer</h4>
+            <p class="t b30 mute" style="--x:1280;--y:651.8">Nous mettons la solution en service, <br>de façon solide et sûre.</p>
+            <i class="rule rule--dark" style="--x:1280;--y:755;--w:512"></i>
+            <p class="t b30" style="--x:1280;--y:770.8">Vos équipes l’utilisent au quotidien.</p>
+          </div>
+        </div>
+        <p class="t b36" style="--x:128;--y:902.95">À la fin de chaque étape, vous décidez de la suite.</p>
+        <footer class="foot"><svg class="logo logo--foot" viewBox="128.5 188 871 127.2" role="img" aria-label="Audaïa" style="--x:128.7;--y:1015.2;--w:148.6"><path d="M138.3 305.5L192.5 236.5Q201.5 226 210.5 236.5L264.7 305.5"/><path d="M296 230.3V268Q296 305.5 333.5 305.5H405.5Q443 305.5 443 268V230.3"/><path d="M482.3 230.3H592Q627 230.3 627 268Q627 305.5 592 305.5H482.3V264.5"/><path d="M661.7 305.5L715.9 236.5Q724.9 226 733.9 236.5L788.1 305.5"/><path d="M824.3 230.3V305.5"/><path d="M863.3 305.5L917.5 236.5Q926.5 226 935.5 236.5L989.7 305.5"/><circle cx="808" cy="198.4" r="10.3"/><circle cx="841" cy="198.4" r="10.3"/></svg><span class="t folio" style="--x:1792;--y:1009.77">14</span></footer>
+      </div></div>
+    </section>
+    <section class="page" id="p15" data-page="15">
+      <div class="screen"><div class="stage">
+        <svg class="art" viewBox="0 0 1920 1080" aria-hidden="true" focusable="false">
+          <path class="main" d="M0 880H632C677.5 880 682 840.9 682 805C682 771.7 685.4 734 711.1 709.8C715.8 705.4 724.3 699.3 730.2 696.8C731 696.4 735.4 694.9 735.7 694.8C741.7 691.3 745 684.4 745 672A46 46 0 1 1 767 672C767 684.4 772.5 690.9 778 696C812.4 729.4 823.7 770 880 770H950C970.5 770 992 761.8 1008.5 750C1012.5 747 1018.5 741.7 1022.3 738.3C1027 734 1030.8 729.8 1035.1 725.3C1036.4 724 1037.8 722.9 1039 721.6C1040.2 720.1 1042.2 717 1043.5 715.3C1050 706.7 1055.2 699.3 1061 690.3C1063.2 686.9 1066.8 681.7 1068.7 678.5C1069.2 677.5 1069.8 675.5 1070.4 674.2C1072.5 670 1075 665.6 1077.2 661.3C1082 651.5 1085.7 642 1090.1 632.3C1091.1 630.1 1092.9 627.3 1093.6 625.5C1094.2 624 1094.4 621.9 1094.9 620.2C1095.8 617.3 1097.1 614.2 1098.1 611.3C1103.2 596.6 1107.7 582.3 1111.6 567.3C1114.8 555 1117.2 542.3 1120 530C1127.3 570.7 1134.5 609.8 1145.5 649.7C1147 655.2 1149 661.3 1150.3 666.7C1150.7 668.6 1150.9 671.3 1151.4 672.9C1152.1 675.2 1153.1 676.6 1154 678.8C1156.7 685.8 1158.9 693.5 1161.5 700.7C1166.5 714.3 1171.5 725.7 1177.4 738.7C1178.4 741 1180.5 746.2 1181.4 747.9C1182.2 749.4 1183.1 750.3 1184 751.7C1185.9 754.6 1187.5 757.8 1189.4 760.7C1194.8 769.2 1203.4 781.3 1211 787.8C1218.3 794.1 1230.1 800 1240 800"/>
+          <path class="main" d="M1920 880H1848C1802.5 880 1798 840.9 1798 805C1798 771.7 1794.6 734 1768.9 709.8C1764.2 705.4 1755.7 699.3 1749.8 696.8C1749 696.4 1744.6 694.9 1744.3 694.8C1738.3 691.3 1735 684.4 1735 672A46 46 0 1 0 1713 672C1713 684.4 1707.5 690.9 1702 696C1667.6 729.4 1656.3 770 1600 770H1530C1509.5 770 1488 761.8 1471.5 750C1467.5 747 1461.5 741.7 1457.7 738.3C1453 734 1449.2 729.8 1444.9 725.3C1443.6 724 1442.2 722.9 1441 721.6C1439.8 720.1 1437.8 717 1436.5 715.3C1430 706.7 1424.8 699.3 1419 690.3C1416.8 686.9 1413.2 681.7 1411.3 678.5C1410.8 677.5 1410.2 675.5 1409.6 674.2C1407.5 670 1405 665.6 1402.8 661.3C1398 651.5 1394.3 642 1389.9 632.3C1388.9 630.1 1387.1 627.3 1386.4 625.5C1385.8 624 1385.6 621.9 1385.1 620.2C1384.2 617.3 1382.9 614.2 1381.9 611.3C1376.8 596.6 1372.3 582.3 1368.4 567.3C1365.2 555 1362.8 542.3 1360 530C1352.7 570.7 1345.5 609.8 1334.5 649.7C1333 655.2 1331 661.3 1329.7 666.7C1329.3 668.6 1329.1 671.3 1328.6 672.9C1327.9 675.2 1326.9 676.6 1326 678.8C1323.3 685.8 1321.1 693.5 1318.5 700.7C1313.5 714.3 1308.5 725.7 1302.6 738.7C1301.6 741 1299.5 746.2 1298.6 747.9C1297.8 749.4 1296.9 750.3 1296 751.7C1294.1 754.6 1292.5 757.8 1290.6 760.7C1285.2 769.2 1276.6 781.3 1269 787.8C1261.7 794.1 1249.9 800 1240 800"/>
+          <path class="box" d="M950 770V880H1530V770"/>
+          <path class="hanger thin" d="M980 764.4V880"/>
+          <path class="hanger thin" d="M1010 748.1V880"/>
+          <path class="hanger thin" d="M1040 718.9V880"/>
+          <path class="hanger thin" d="M1070 673.1V880"/>
+          <path class="hanger thin" d="M1095 617V880"/>
+          <path class="hanger thin" d="M1150 661.8V880"/>
+          <path class="hanger thin" d="M1180 742.5V880"/>
+          <path class="hanger thin" d="M1210 786V880"/>
+          <path class="hanger thin" d="M1240 800V880"/>
+          <path class="hanger thin" d="M1270 786V880"/>
+          <path class="hanger thin" d="M1300 742.5V880"/>
+          <path class="hanger thin" d="M1330 661.8V880"/>
+          <path class="hanger thin" d="M1385 617V880"/>
+          <path class="hanger thin" d="M1410 673.1V880"/>
+          <path class="hanger thin" d="M1440 718.9V880"/>
+          <path class="hanger thin" d="M1470 748.1V880"/>
+          <path class="hanger thin" d="M1500 764.4V880"/>
+          <path class="tower" d="M1120 926V530"/>
+          <circle class="ring paper" cx="1120" cy="530" r="12"/>
+          <path class="tower" d="M1360 926V530"/>
+          <circle class="ring paper" cx="1360" cy="530" r="12"/>
+          <path class="wave" d="M1152 912C1155.8 909.5 1157.2 908.2 1161.7 906.9C1178.3 902 1183.5 919.9 1199.8 917.7C1205.1 916.9 1207.7 914.8 1212 912"/>
+          <path class="wave" d="M1328 912C1324.2 909.5 1322.8 908.2 1318.3 906.9C1301.7 902 1296.5 919.9 1280.2 917.7C1274.9 916.9 1272.3 914.8 1268 912"/>
+        </svg>
+        <h2 class="t title" style="--x:128;--y:128.1">Alors, parlons de votre projet&nbsp;!</h2>
+        <p class="t t88" style="--x:128;--y:268.75">Kris Vijitkasem</p>
+        <p class="t b40" style="--x:128;--y:384.6"><a href="mailto:kris.vijitkasem@audaia.com">kris.vijitkasem@audaia.com</a></p>
+        <p class="t b40" style="--x:128;--y:458.6"><a href="tel:+33766875569">07 66 87 55 69</a></p>
+        <div class="slot" data-crop="610 500 1260 435"></div>
+        <svg class="logo logo--end" viewBox="128.5 188 871 127.2" role="img" aria-label="Audaïa" style="--x:129;--y:938;--w:298"><path d="M138.3 305.5L192.5 236.5Q201.5 226 210.5 236.5L264.7 305.5"/><path d="M296 230.3V268Q296 305.5 333.5 305.5H405.5Q443 305.5 443 268V230.3"/><path d="M482.3 230.3H592Q627 230.3 627 268Q627 305.5 592 305.5H482.3V264.5"/><path d="M661.7 305.5L715.9 236.5Q724.9 226 733.9 236.5L788.1 305.5"/><path d="M824.3 230.3V305.5"/><path d="M863.3 305.5L917.5 236.5Q926.5 226 935.5 236.5L989.7 305.5"/><circle cx="808" cy="198.4" r="10.3"/><circle cx="841" cy="198.4" r="10.3"/></svg>
+      </div></div>
+    </section>
+  </main>
+  <script src="js/vendor/gsap.min.js"></script>
+  <script src="js/vendor/ScrollTrigger.min.js"></script>
+  <script src="js/vendor/DrawSVGPlugin.min.js"></script>
+  <script src="js/vendor/SplitText.min.js"></script>
+  <script src="js/scenes.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
